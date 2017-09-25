@@ -25,7 +25,7 @@ Parameters:
       * `stateSerializer` - `Function`, that is called on every action. It's return is then passed as props to View component, if not specified state is passed as is.
       * `middlewares` - List of middlewares, which are called on action. May intercept actions for analytics, debugging and other purposes
 
-Returns:
-      * `streamWrapper` - `StreamWrapper` instance, that was created to pass all actions in app. May be used to send actions inside app
-      * `shutdown` - `Function`, that closes all `streamWrapper` and all other side-effects that was created by app, unmounts View from DOM.
-      * `component` - React object, that is returned by `ReactDOM.render`.
+Returns object with keys:
+   * `streamWrapper` - `StreamWrapper` instance, that was created to pass all actions in app. May be used to send actions inside app
+   * `shutdown` - `Function`, that closes all `streamWrapper` and all other side-effects that was created by app, unmounts View from DOM.
+   * `component` - React object, that is returned by `ReactDOM.render`.
