@@ -4,4 +4,4 @@
 
 It depends on [Rx.js](https://github.com/Reactive-Extensions/RxJS), uses decorator syntax and is pretty easy to use.
 
-* [[API]]
+* [[API Reference]]
