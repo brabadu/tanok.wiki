@@ -1,5 +1,3 @@
-# API Reference
-
 ## function tanok(initialState, update, view, options)
 
 Main entry point and the easiest way to create tanok app. 
