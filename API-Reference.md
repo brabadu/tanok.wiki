@@ -3,14 +3,16 @@
 Main entry point and the easiest way to create tanok app. 
 Examples:
 ```js
-   tanok(
-      {counter: 0},
-      new CounterDispatcher,
-      CounterView,
-      {
-         container: document.getElementById('root'),
-      }
-   );
+import {tanok} from 'tanok';
+...
+tanok(
+    {counter: 0},
+    new CounterDispatcher,
+    CounterView,
+    {
+        container: document.getElementById('root'),
+    }
+);
 ```
 
 Parameters:
